@@ -1,0 +1,21 @@
+Module 16 Problem 1 - Concert Ticket Calculator
+Based on Module 6 Problem 4
+
+INPUT
+Number of concert tickets
+
+PROCESS
+1. Open a GUI window.
+2. Enter the number of tickets and click Calculate.
+3. Check that the quantity is a positive whole number.
+4. Determine the price per ticket:
+   25 or more = $50
+   10 to 24 = $60
+   5 to 9 = $70
+   Less than 5 = $75
+5. Total cost = quantity * price per ticket.
+
+OUTPUT
+Number of tickets
+Price per ticket (two decimal places)
+Total cost (two decimal places)

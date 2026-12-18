@@ -1,0 +1,24 @@
+Module 16 Problem 2 - Concert Ticket Calculator with File Output
+Based on Module 6 Problem 4
+
+INPUT
+Number of concert tickets
+
+PROCESS
+1. Open a GUI window.
+2. Enter the number of tickets and click Calculate and Save.
+3. Check that the quantity is a positive whole number.
+4. Determine the price per ticket:
+   25 or more = $50
+   10 to 24 = $60
+   5 to 9 = $70
+   Less than 5 = $75
+5. Total cost = quantity * price per ticket.
+6. Open TicketResults.txt in append mode.
+   If the file does not exist, it is created.
+   If the file exists, keep its contents and add the new results.
+7. Write the results to the file and close it.
+
+OUTPUT
+Number of tickets, price per ticket and total cost
+Display results in GUI and save them to TicketResults.txt.

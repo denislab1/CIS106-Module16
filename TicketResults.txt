@@ -1,0 +1,8 @@
+Number of tickets:            12
+Price per ticket:          60.00
+Total cost:               720.00
+
+Number of tickets:            30
+Price per ticket:          50.00
+Total cost:              1500.00
+
